@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting...</title>
+  <script>
+    (function () {
+      const GAS_BASE = 'https://script.google.com/macros/s/AKfycbwKhdNoiRwrY86heNb27pLhhD3Qr7gfOnWNVSSyOI4DTy58V6dQzFj8VwNhILE01BVX/exec';
+      const params = new URLSearchParams(location.search);
+      const img = params.get('img');
+      const target = img
+        ? `${GAS_BASE}?img=${encodeURIComponent(img)}`
+        : GAS_BASE;
+      location.replace(target);
+    })();
+  </script>
+</head>
+<body>Redirecting...</body>
+</html>
