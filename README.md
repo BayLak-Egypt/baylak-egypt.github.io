@@ -1,6 +1,7 @@
 <p align="center">
-<img width="600" height="600" alt="1000242877-crop" src="https://github.com/user-attachments/assets/238105a2-e916-4c40-81d6-24c112ce052f" />
+  <img src="https://github.com/user-attachments/assets/238105a2-e916-4c40-81d6-24c112ce052f" alt="1000242877-crop" width="180" />
 </p>
+
 
 <p align="center">
   <img src="https://baylak-egypt.github.io/?img=⚽.gif" alt="GIF Emoji" width="50">
